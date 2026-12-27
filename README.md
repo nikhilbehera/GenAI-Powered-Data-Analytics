@@ -103,9 +103,5 @@ Fairness will also be reviewed across relevant customer groups.
 ## 9. Conclusion
 This project demonstrates the data analytics workflow, from understanding and cleaning customer data to performing EDA and preparing a predictive modelling strategy. The findings provide a foundation for further credit risk analysis and responsible model development.
 
-## 10. Author
-**Nikhil Kumar Behera**
-
-GitHub: https://github.com/nikhilbehera
 
 LinkedIn: https://www.linkedin.com/in/nikhilb002/
